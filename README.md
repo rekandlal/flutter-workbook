@@ -30,3 +30,27 @@ flutter-code-lab/
 ├── mini-projects/
 └── README.md
 ```
+## 🎯 Goals
+
+- Practice Flutter concepts regularly.
+- Write clean and reusable code.
+- Build small applications and UI components.
+- Learn by implementing real-world examples.
+- Track my progress through GitHub commits.
+
+## 🛠️ Technologies
+
+- Flutter
+- Dart
+- Android Studio / VS Code
+- Git & GitHub
+
+## 📈 Learning Approach
+
+Learn → Practice → Build → Improve
+
+This repository will continue to grow as I explore new concepts and build more projects with Flutter.
+
+---
+
+**Learning Flutter, one commit at a time!** 💙
