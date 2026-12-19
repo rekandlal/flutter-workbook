@@ -72,31 +72,31 @@ class HomePage extends StatelessWidget{
 
 
 
-      body: Center(
-        child: Text(
-          "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.",
-          style: GoogleFonts.inter(
-            color: Color(0xFFBF360C),
-            fontSize: 22,
-            fontWeight: FontWeight.w700,
+      body: Align(
+        alignment: Alignment(0,0),
+          child: Text(
+            "Hello World!",
+            style: GoogleFonts.inter(
+              color: Color(0xFFBF360C),
+              fontSize: 22,
+              fontWeight: FontWeight.w700,
 
-            backgroundColor: Colors.lightGreen,
-            // decoration: TextDecoration.lineThrough,
-            // decorationColor: Colors.white,
-            // decorationStyle: TextDecorationStyle.solid,
+              backgroundColor: Colors.lightGreen,
+              // decoration: TextDecoration.lineThrough,
+              // decorationColor: Colors.white,
+              // decorationStyle: TextDecorationStyle.solid,
 
-            fontStyle: FontStyle.italic,
+              fontStyle: FontStyle.italic,
 
-            letterSpacing: 1,
-            wordSpacing: 3,
+              letterSpacing: 1,
+              wordSpacing: 3,
+            ),
+
+            textAlign: TextAlign.start,
+            // overflow: TextOverflow.ellipsis,
+            // maxLines: 2,
           ),
-
-          textAlign: TextAlign.start,
-          // overflow: TextOverflow.ellipsis,
-          // maxLines: 2,
         ),
-      ),
-
     );
   }
 
