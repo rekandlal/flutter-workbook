@@ -27,15 +27,50 @@ class HomePage extends StatelessWidget{
 
         backgroundColor: Color(0xFFFBE9E7),
 
+        // appBar: AppBar(
+        //   title: Text("Text Widget Properties",
+        //     style: TextStyle(color: Colors.white, fontSize: 25, fontWeight: FontWeight.w500),
+        //   ),
+        //
+        //   centerTitle: true,
+        //
+        //   backgroundColor: Color(0xFFBF360C),
+        // ),
+
         appBar: AppBar(
-          title: Text("Text Widget Properties",
-            style: TextStyle(color: Colors.white, fontSize: 25, fontWeight: FontWeight.w500),
+          title: RichText(
+              text: TextSpan(
+                children: [
+                  // first part
+
+                  TextSpan(
+                    text: "Text Widget",
+                    style: TextStyle(
+                      color: Colors.white,
+                      fontSize: 25,
+                      fontWeight: FontWeight.normal,
+                    )
+                  ),
+
+                  // second part
+
+                  TextSpan(
+                      text: " Properties",
+                      style: TextStyle(
+                        color: Colors.black,
+                        fontSize: 25,
+                        fontWeight: FontWeight.bold,
+                      )
+                  ),
+                ]
+              ),
           ),
 
           centerTitle: true,
-
           backgroundColor: Color(0xFFBF360C),
         ),
+
+
 
       body: Center(
         child: Text(
@@ -57,8 +92,8 @@ class HomePage extends StatelessWidget{
           ),
 
           textAlign: TextAlign.start,
-          overflow: TextOverflow.ellipsis,
-          maxLines: 2,
+          // overflow: TextOverflow.ellipsis,
+          // maxLines: 2,
         ),
       ),
 
