@@ -1,5 +1,6 @@
 
 import 'package:material_ui/material_ui.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 void main() {
   runApp(MyApp());
@@ -17,47 +18,96 @@ class MyApp extends StatelessWidget{
 
 }
 
-
 class HomePage extends StatelessWidget{
-
-  int count = 0;
 
   @override
   Widget build(BuildContext context) {
 
-    print("build method called");
     return Scaffold(
 
-      appBar: AppBar(
-        title: Text('Counter App'),
-        backgroundColor: Colors.amberAccent,
-      ),
+        backgroundColor: Color(0xFFFBE9E7),
+
+        appBar: AppBar(
+          title: Text("Text Widget Properties",
+            style: TextStyle(color: Colors.white, fontSize: 25, fontWeight: FontWeight.w500),
+          ),
+
+          centerTitle: true,
+
+          backgroundColor: Color(0xFFBF360C),
+        ),
 
       body: Center(
-        child: StatefulBuilder(
-            builder: (context, setState) {
-              return Column(
-                mainAxisAlignment:  MainAxisAlignment.center,
+        child: Text(
+          "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged.",
+          style: GoogleFonts.inter(
+            color: Color(0xFFBF360C),
+            fontSize: 22,
+            fontWeight: FontWeight.w700,
 
-                children: [
-                  Text('$count', style: TextStyle(fontSize: 34, fontWeight: FontWeight.w400, color: Colors.black) ),
-                  ElevatedButton(onPressed: (){
+            backgroundColor: Colors.lightGreen,
+            // decoration: TextDecoration.lineThrough,
+            // decorationColor: Colors.white,
+            // decorationStyle: TextDecorationStyle.solid,
 
-                    setState( () {
-                      count++;
-                      print(count);
-                    });
+            fontStyle: FontStyle.italic,
 
-                  }, child: Icon(Icons.add))
-                ],
-              );
-            }
-        )
-      )
+            letterSpacing: 1,
+            wordSpacing: 3,
+          ),
+
+          textAlign: TextAlign.start,
+          overflow: TextOverflow.ellipsis,
+          maxLines: 2,
+        ),
+      ),
+
     );
   }
 
 }
+
+//
+// class HomePage extends StatelessWidget{
+//
+//   int count = 0;
+//
+//   @override
+//   Widget build(BuildContext context) {
+//
+//     print("build method called");
+//     return Scaffold(
+//
+//       appBar: AppBar(
+//         title: Text('Counter App'),
+//         backgroundColor: Colors.amberAccent,
+//       ),
+//
+//       body: Center(
+//         child: StatefulBuilder(
+//             builder: (context, setState) {
+//               return Column(
+//                 mainAxisAlignment:  MainAxisAlignment.center,
+//
+//                 children: [
+//                   Text('$count', style: TextStyle(fontSize: 34, fontWeight: FontWeight.w400, color: Colors.black) ),
+//                   ElevatedButton(onPressed: (){
+//
+//                     setState( () {
+//                       count++;
+//                       print(count);
+//                     });
+//
+//                   }, child: Icon(Icons.add))
+//                 ],
+//               );
+//             }
+//         )
+//       )
+//     );
+//   }
+//
+// }
 
 
 
