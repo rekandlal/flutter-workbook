@@ -25,199 +25,97 @@ class HomePage extends StatelessWidget{
 
     return Scaffold(
 
-        backgroundColor: Color(0xFFFBE9E7),
-
-        // appBar: AppBar(
-        //   title: Text("Text Widget Properties",
-        //     style: TextStyle(color: Colors.white, fontSize: 25, fontWeight: FontWeight.w500),
-        //   ),
-        //
-        //   centerTitle: true,
-        //
-        //   backgroundColor: Color(0xFFBF360C),
-        // ),
-
         appBar: AppBar(
-          title: RichText(
-              text: TextSpan(
-                children: [
-                  // first part
 
-                  TextSpan(
-                    text: "Text Widget",
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 25,
-                      fontWeight: FontWeight.normal,
-                    )
-                  ),
-
-                  // second part
-
-                  TextSpan(
-                      text: " Properties",
-                      style: TextStyle(
-                        color: Colors.black,
-                        fontSize: 25,
-                        fontWeight: FontWeight.bold,
-                      )
-                  ),
-                ]
-              ),
-          ),
-
+          // add heading of the AppBar
+          title: Text("Creetzi"),
+          backgroundColor: Colors.deepOrange,
           centerTitle: true,
-          backgroundColor: Color(0xFFBF360C),
-        ),
 
+          // add shadow below of the AppBar
+          elevation: 15,
+          shadowColor: Colors.black,
+          surfaceTintColor: Colors.transparent,
 
+          // add leading
+          leading: IconButton(onPressed: () { print("Menu clicked");}, icon: Icon(Icons.menu)),
 
-      body: Align(
-        alignment: Alignment(0,0),
-          child: Text(
-            "Hello World!",
-            style: GoogleFonts.inter(
-              color: Color(0xFFBF360C),
-              fontSize: 22,
-              fontWeight: FontWeight.w700,
-
-              backgroundColor: Colors.lightGreen,
-              // decoration: TextDecoration.lineThrough,
-              // decorationColor: Colors.white,
-              // decorationStyle: TextDecorationStyle.solid,
-
-              fontStyle: FontStyle.italic,
-
-              letterSpacing: 1,
-              wordSpacing: 3,
+          // add actions
+          actions: [
+            IconButton(
+              onPressed: () {
+                print("Search clicked");
+              },
+              icon: Icon(Icons.search),
             ),
 
-            textAlign: TextAlign.start,
-            // overflow: TextOverflow.ellipsis,
-            // maxLines: 2,
-          ),
+            IconButton(
+              onPressed: () {
+                print("Notifications clicked");
+              },
+              icon: Icon(Icons.notifications),
+            ),
+          ],
+
         ),
+
+
+        // body with Center = only for center a child
+        // body: Container(
+        //
+        //   color: Colors.lightGreen,
+        //
+        //   child: Center(
+        //     widthFactor: 2,
+        //     child: Container(
+        //         width: 100,
+        //         height: 50,
+        //         color: Colors.blue,
+        //
+        //     ),
+        //
+        //   ),
+        // ),
+
+        // body with Algin = for spec ific position a child
+        // body: Container(
+        //
+        //   color: Colors.lightGreen,
+        //
+        //   child: Align(
+        //     widthFactor: 2,
+        //     heightFactor: 5,
+        //     alignment: Alignment.centerRight,
+        //     child: Container(
+        //       color: Colors.black,
+        //       width: 100,
+        //       height: 50,
+        //     ),
+        //   ),
+        // ),
+
+
+        // body with Padding = add empty space around the child which i want to do that.
+        body: Padding(
+
+          // padding: EdgeInsets.all(20),
+          padding: EdgeInsets.symmetric(vertical: 200),
+          child: Container(
+            color: Colors.blue,
+            width: 100,
+            height: 100,
+          ),
+
+        ),
+
+
+
+
+
+
     );
+
+
+
   }
-
 }
-
-//
-// class HomePage extends StatelessWidget{
-//
-//   int count = 0;
-//
-//   @override
-//   Widget build(BuildContext context) {
-//
-//     print("build method called");
-//     return Scaffold(
-//
-//       appBar: AppBar(
-//         title: Text('Counter App'),
-//         backgroundColor: Colors.amberAccent,
-//       ),
-//
-//       body: Center(
-//         child: StatefulBuilder(
-//             builder: (context, setState) {
-//               return Column(
-//                 mainAxisAlignment:  MainAxisAlignment.center,
-//
-//                 children: [
-//                   Text('$count', style: TextStyle(fontSize: 34, fontWeight: FontWeight.w400, color: Colors.black) ),
-//                   ElevatedButton(onPressed: (){
-//
-//                     setState( () {
-//                       count++;
-//                       print(count);
-//                     });
-//
-//                   }, child: Icon(Icons.add))
-//                 ],
-//               );
-//             }
-//         )
-//       )
-//     );
-//   }
-//
-// }
-
-
-
-
-//
-// import 'package:flutter/material.dart';
-//
-// void main() {
-//   runApp(MyApp());
-// }
-//
-// class MyApp extends StatelessWidget {
-//
-//   @override
-//   Widget build(BuildContext context) {
-//
-//     return MaterialApp(
-//       debugShowCheckedModeBanner: false,
-//       home: HomePage(),
-//     );
-//   }
-// }
-//
-// class HomePage extends StatefulWidget {
-//
-//   @override
-//   State<HomePage> createState() {
-//     return HomePageState();
-//   }
-// }
-//
-// class HomePageState extends State<HomePage> {
-//
-//   int count = 0;
-//
-//   @override
-//   Widget build(BuildContext context) {
-//     print("build method call");
-//     return Scaffold(
-//
-//       appBar: AppBar(
-//         title: Text('Counter App'),
-//         backgroundColor: Colors.amberAccent,
-//       ),
-//
-//       body: Center(
-//         child: Column(
-//           mainAxisAlignment: MainAxisAlignment.center,
-//
-//           children: [
-//
-//             Text(
-//               '$count',
-//               style: TextStyle(
-//                 fontSize: 34,
-//                 fontWeight: FontWeight.w400,
-//                 color: Colors.black,
-//               ),
-//             ),
-//
-//             ElevatedButton(
-//               onPressed: () {
-//
-//                 setState(() {
-//                   count++;
-//                   print(count);
-//                 });
-//
-//               },
-//               child: Icon(Icons.add),
-//             ),
-//
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
