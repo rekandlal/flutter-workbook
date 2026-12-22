@@ -142,41 +142,32 @@ class HomePage extends StatelessWidget{
 
       body: Row(
 
-        // spacing: 20.0,
         mainAxisAlignment: MainAxisAlignment.center,
-        // crossAxisAlignment: CrossAxisAlignment.center,
 
         mainAxisSize: MainAxisSize.max,
 
         children: [
-          Expanded(
-            flex: 3,
-            child: Container(
+            Container(
               width: 100,
               height: 100,
               color: Colors.lightGreen,
             ),
-          ),
 
-          // Flexible(
-          //   // fit: FlexFit.tight,
-          //   fit:FlexFit.loose,
+            Spacer(),
+
             Container(
               width: 100,
               height: 100,
               color: Colors.redAccent,
             ),
-          // ),
 
-          Expanded(
-            flex: 2,
-            child: Container(
-              width: 100,
-              height: 100,
-              color: Colors.pinkAccent,
-            ),
+          Spacer(),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.pinkAccent,
           ),
-
 
         ],
       ),
