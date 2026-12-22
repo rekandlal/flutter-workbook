@@ -143,39 +143,79 @@ class HomePage extends StatelessWidget{
       body: Row(
 
         // spacing: 20.0,
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        mainAxisAlignment: MainAxisAlignment.center,
         // crossAxisAlignment: CrossAxisAlignment.center,
 
         mainAxisSize: MainAxisSize.max,
 
         children: [
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.lightGreen,
+          Expanded(
+            flex: 3,
+            child: Container(
+              width: 100,
+              height: 100,
+              color: Colors.lightGreen,
+            ),
           ),
 
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.redAccent,
-          ),
+          // Flexible(
+          //   // fit: FlexFit.tight,
+          //   fit:FlexFit.loose,
+            Container(
+              width: 100,
+              height: 100,
+              color: Colors.redAccent,
+            ),
+          // ),
 
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.pinkAccent,
+          Expanded(
+            flex: 2,
+            child: Container(
+              width: 100,
+              height: 100,
+              color: Colors.pinkAccent,
+            ),
           ),
 
 
         ],
       ),
 
-
-
-
-
-
+      // flexible widgets
+      // body: Row(
+      //
+      //   // spacing: 20.0,
+      //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      //   // crossAxisAlignment: CrossAxisAlignment.center,
+      //
+      //   mainAxisSize: MainAxisSize.max,
+      //
+      //   children: [
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Flexible(
+      //       // fit: FlexFit.tight,
+      //       fit:FlexFit.loose,
+      //       child: Container(
+      //         width: 200,
+      //         height: 100,
+      //         color: Colors.redAccent,
+      //       ),
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //
+      //   ],
+      // ),
 
 
     );
