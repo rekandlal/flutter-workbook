@@ -96,17 +96,82 @@ class HomePage extends StatelessWidget{
 
 
         // body with Padding = add empty space around the child which i want to do that.
-        body: Padding(
+        // body: Padding(
+        //
+        //   // padding: EdgeInsets.all(20),
+        //   padding: EdgeInsets.symmetric(vertical: 200),
+        //   child: Container(
+        //     color: Colors.blue,
+        //     width: 100,
+        //     height: 100,
+        //   ),
+        //
+        // ),
 
-          // padding: EdgeInsets.all(20),
-          padding: EdgeInsets.symmetric(vertical: 200),
-          child: Container(
-            color: Colors.blue,
+
+        // add column
+        // body: Column(
+        //
+        //   spacing: 20.0,
+        //   // mainAxisAlignment: MainAxisAlignment.center,
+        //   crossAxisAlignment: CrossAxisAlignment.start,
+        //
+        //   children: [
+        //     Container(
+        //       width: 100,
+        //       height: 100,
+        //       color: Colors.lightGreen,
+        //     ),
+        //
+        //     Container(
+        //       width: 100,
+        //       height: 100,
+        //       color: Colors.redAccent,
+        //     ),
+        //
+        //     Container(
+        //       width: 100,
+        //       height: 100,
+        //       color: Colors.pinkAccent,
+        //     ),
+        //
+        //
+        //   ],
+        // ),
+
+
+      body: Row(
+
+        // spacing: 20.0,
+        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        // crossAxisAlignment: CrossAxisAlignment.center,
+
+        mainAxisSize: MainAxisSize.max,
+
+        children: [
+          Container(
             width: 100,
             height: 100,
+            color: Colors.lightGreen,
           ),
 
-        ),
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.redAccent,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.pinkAccent,
+          ),
+
+
+        ],
+      ),
+
+
 
 
 
