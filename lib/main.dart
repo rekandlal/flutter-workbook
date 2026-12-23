@@ -139,29 +139,40 @@ class HomePage extends StatelessWidget{
         //   ],
         // ),
 
+      // wrap widget
+      body: Wrap(
+        direction: Axis.horizontal,
+        spacing: 10,
+        runSpacing: 10,
 
-      body: Row(
+        runAlignment: WrapAlignment.spaceEvenly,
 
-        mainAxisAlignment: MainAxisAlignment.center,
-
-        mainAxisSize: MainAxisSize.max,
+        crossAxisAlignment: WrapCrossAlignment.start,
 
         children: [
-            Container(
-              width: 100,
-              height: 100,
-              color: Colors.lightGreen,
-            ),
+          Container(
+            width: 100,
+            height: 200,
+            color: Colors.lightGreen,
+          ),
 
-            Spacer(),
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.amber,
+          ),
 
-            Container(
-              width: 100,
-              height: 100,
-              color: Colors.redAccent,
-            ),
+          Container(
+            width: 100,
+            height: 150,
+            color: Colors.deepPurple,
+          ),
 
-          Spacer(),
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.redAccent,
+          ),
 
           Container(
             width: 100,
@@ -171,6 +182,40 @@ class HomePage extends StatelessWidget{
 
         ],
       ),
+
+
+
+      // body: Row(
+      //
+      //   mainAxisAlignment: MainAxisAlignment.center,
+      //
+      //   mainAxisSize: MainAxisSize.max,
+      //
+      //   children: [
+      //       Container(
+      //         width: 100,
+      //         height: 100,
+      //         color: Colors.lightGreen,
+      //       ),
+      //
+      //       // Spacer(),
+      //
+      //       Container(
+      //         width: 100,
+      //         height: 100,
+      //         color: Colors.redAccent,
+      //       ),
+      //
+      //     // Spacer(),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //   ],
+      // ),
 
       // flexible widgets
       // body: Row(
