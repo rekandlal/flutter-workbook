@@ -140,13 +140,16 @@ class HomePage extends StatelessWidget{
         // ),
 
       // ListView Widget
-      body: ListView(
+      body: GridView(
 
-        scrollDirection: Axis.vertical,
         padding: EdgeInsets.all(10),
-        // reverse: true,
-        controller: ScrollController(),
-        physics: ClampingScrollPhysics(),
+        gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+          maxCrossAxisExtent: 500,
+          crossAxisSpacing: 10,// vertical space between run (lines)
+          mainAxisSpacing: 10,// horizontal space between run (lines)
+
+          childAspectRatio: 1,
+        ),
         children: [
           Container(
             width: 100,
