@@ -139,20 +139,18 @@ class HomePage extends StatelessWidget{
         //   ],
         // ),
 
-      // wrap widget
-      body: Wrap(
-        direction: Axis.horizontal,
-        spacing: 10,
-        runSpacing: 10,
+      // ListView Widget
+      body: ListView(
 
-        runAlignment: WrapAlignment.spaceEvenly,
-
-        crossAxisAlignment: WrapCrossAlignment.start,
-
+        scrollDirection: Axis.vertical,
+        padding: EdgeInsets.all(10),
+        // reverse: true,
+        controller: ScrollController(),
+        physics: ClampingScrollPhysics(),
         children: [
           Container(
             width: 100,
-            height: 200,
+            height: 100,
             color: Colors.lightGreen,
           ),
 
@@ -164,7 +162,7 @@ class HomePage extends StatelessWidget{
 
           Container(
             width: 100,
-            height: 150,
+            height: 100,
             color: Colors.deepPurple,
           ),
 
@@ -180,8 +178,146 @@ class HomePage extends StatelessWidget{
             color: Colors.pinkAccent,
           ),
 
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.lightGreen,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.amber,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.deepPurple,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.redAccent,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.pinkAccent,
+          ),
+
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.lightGreen,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.amber,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.deepPurple,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.redAccent,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.pinkAccent,
+          ),
+
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.lightGreen,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.amber,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.deepPurple,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.redAccent,
+          ),
+
+          Container(
+            width: 100,
+            height: 100,
+            color: Colors.pinkAccent,
+          ),
+
+
         ],
       ),
+
+
+      // wrap widget
+      // body: Wrap(
+      //   direction: Axis.horizontal,
+      //   spacing: 10,
+      //   runSpacing: 10,
+      //
+      //   runAlignment: WrapAlignment.spaceEvenly,
+      //
+      //   crossAxisAlignment: WrapCrossAlignment.start,
+      //
+      //   children: [
+      //     Container(
+      //       width: 100,
+      //       height: 200,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.amber,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 150,
+      //       color: Colors.deepPurple,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.redAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //   ],
+      // ),
 
 
 
