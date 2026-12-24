@@ -140,6 +140,31 @@ class HomePage extends StatelessWidget{
         // ),
 
 
+      // Card Widget
+      body: SizedBox(
+        height: 200,
+        width: 300,
+        child: Card(
+          color: Colors.amberAccent,
+          shadowColor: Colors.black,
+          child: Padding(
+            padding: EdgeInsets.all(20),
+            child: Column(
+              children: [
+                Text(
+                  "Abhishek Vishwakarma",
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                Text("Software Engineer"),
+              ],
+            ),
+          ),
+        ),
+      ),
+
+
       // Stack Widget
       // body: Center(
       //
