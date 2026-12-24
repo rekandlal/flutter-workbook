@@ -139,143 +139,183 @@ class HomePage extends StatelessWidget{
         //   ],
         // ),
 
-      // ListView Widget
-      body: GridView(
 
-        padding: EdgeInsets.all(10),
-        gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
-          maxCrossAxisExtent: 500,
-          crossAxisSpacing: 10,// vertical space between run (lines)
-          mainAxisSpacing: 10,// horizontal space between run (lines)
-
-          childAspectRatio: 1,
-        ),
-        children: [
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.lightGreen,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.amber,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.deepPurple,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.redAccent,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.pinkAccent,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.lightGreen,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.amber,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.deepPurple,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.redAccent,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.pinkAccent,
-          ),
+      // Stack Widget
+      // body: Center(
+      //
+      //   child: Stack(
+      //
+      //     clipBehavior: Clip.none,
+      //
+      //     children: [
+      //       Container(
+      //         width: 300,
+      //         height: 300,
+      //         color: Colors.yellow,
+      //       ),
+      //
+      //       Container(
+      //         width: 200,
+      //         height: 200,
+      //         color: Colors.redAccent,
+      //       ),
+      //
+      //       Positioned(
+      //
+      //         top: 20,
+      //         left: 202,
+      //
+      //         child: Container(
+      //         width: 150,
+      //         height: 150,
+      //         color: Colors.black,
+      //         )
+      //       )
+      //
+      //     ],
+      //   ),
+      // ),
 
 
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.lightGreen,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.amber,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.deepPurple,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.redAccent,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.pinkAccent,
-          ),
-
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.lightGreen,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.amber,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.deepPurple,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.redAccent,
-          ),
-
-          Container(
-            width: 100,
-            height: 100,
-            color: Colors.pinkAccent,
-          ),
-
-
-        ],
-      ),
+      // // ListView Widget
+      // body: GridView(
+      //
+      //   padding: EdgeInsets.all(10),
+      //   gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+      //     maxCrossAxisExtent: 500,
+      //     crossAxisSpacing: 10,// vertical space between run (lines)
+      //     mainAxisSpacing: 10,// horizontal space between run (lines)
+      //
+      //     childAspectRatio: 1,
+      //   ),
+      //
+      //
+      //   children: [
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.amber,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.deepPurple,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.redAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.amber,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.deepPurple,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.redAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.amber,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.deepPurple,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.redAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.lightGreen,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.amber,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.deepPurple,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.redAccent,
+      //     ),
+      //
+      //     Container(
+      //       width: 100,
+      //       height: 100,
+      //       color: Colors.pinkAccent,
+      //     ),
+      //
+      //
+      //   ],
+      // ),
 
 
       // wrap widget
