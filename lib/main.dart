@@ -60,6 +60,20 @@ class HomePage extends StatelessWidget{
         ),
 
 
+
+        // CircleAvatar widget
+        body: Center(
+          child: CircleAvatar(
+            radius: 200,
+            backgroundColor: Colors.pink,
+            backgroundImage: AssetImage(
+              'assets/image/mia-khalifa.png',
+            ),
+
+          )
+        ),
+
+
         // body with Center = only for center a child
         // body: Container(
         //
@@ -291,82 +305,82 @@ class HomePage extends StatelessWidget{
         // )
 
       // new one ListTile Widget
-      body: ListView(
-
-        children: [
-
-          ListTile(
-            leading: Icon(Icons.home, size: 32),
-            title: Text("Home"),
-            subtitle: Text("Home Page"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.settings, size: 32),
-            title: Text("Settings"),
-            subtitle: Text("Manage your settings"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.notifications, size: 32),
-            title: Text("Notifications"),
-            subtitle: Text("Check your notifications"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.email, size: 32),
-            title: Text("Email"),
-            subtitle: Text("Check your emails"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.favorite, size: 32),
-            title: Text("Favorites"),
-            subtitle: Text("Your favorite items"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.shopping_cart, size: 32),
-            title: Text("Cart"),
-            subtitle: Text("Your shopping cart"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.history, size: 32),
-            title: Text("History"),
-            subtitle: Text("Recently viewed"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.help, size: 32),
-            title: Text("Help"),
-            subtitle: Text("Get support"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.info, size: 32),
-            title: Text("About"),
-            subtitle: Text("About our application"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-
-          ListTile(
-            leading: Icon(Icons.logout, size: 32),
-            title: Text("Logout"),
-            subtitle: Text("Sign out of your account"),
-            trailing: Icon(Icons.arrow_forward_ios),
-          ),
-        ],
-
-      ),
+      // body: ListView(
+      //
+      //   children: [
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.home, size: 32),
+      //       title: Text("Home"),
+      //       subtitle: Text("Home Page"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.settings, size: 32),
+      //       title: Text("Settings"),
+      //       subtitle: Text("Manage your settings"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.notifications, size: 32),
+      //       title: Text("Notifications"),
+      //       subtitle: Text("Check your notifications"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.email, size: 32),
+      //       title: Text("Email"),
+      //       subtitle: Text("Check your emails"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.favorite, size: 32),
+      //       title: Text("Favorites"),
+      //       subtitle: Text("Your favorite items"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.shopping_cart, size: 32),
+      //       title: Text("Cart"),
+      //       subtitle: Text("Your shopping cart"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.history, size: 32),
+      //       title: Text("History"),
+      //       subtitle: Text("Recently viewed"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.help, size: 32),
+      //       title: Text("Help"),
+      //       subtitle: Text("Get support"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.info, size: 32),
+      //       title: Text("About"),
+      //       subtitle: Text("About our application"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //
+      //     ListTile(
+      //       leading: Icon(Icons.logout, size: 32),
+      //       title: Text("Logout"),
+      //       subtitle: Text("Sign out of your account"),
+      //       trailing: Icon(Icons.arrow_forward_ios),
+      //     ),
+      //   ],
+      //
+      // ),
 
 
       // // Card Widget
