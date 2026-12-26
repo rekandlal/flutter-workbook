@@ -73,28 +73,46 @@ class HomePage extends StatelessWidget{
         //   )
         // ),
 
-        body: Column(
-          children: [
-            ListTile(
-              leading: Icon(Icons.home),
-              title: Text("Home"),
-            ),
+        // body: Column(
+        //   children: [
+        //     ListTile(
+        //       leading: Icon(Icons.home),
+        //       title: Text("Home"),
+        //     ),
+        //
+        //     Divider(
+        //       height: 30,
+        //       thickness: 3,
+        //       color: Colors.orange,
+        //       indent: 20,
+        //       endIndent: 20,
+        //     ),
+        //
+        //     ListTile(
+        //       leading: Icon(Icons.person),
+        //       title: Text("Profile"),
+        //     ),
+        //   ],
+        // ),
+        //
 
-            Divider(
-              height: 30,
-              thickness: 3,
-              color: Colors.orange,
-              indent: 20,
-              endIndent: 20,
-            ),
 
-            ListTile(
-              leading: Icon(Icons.person),
-              title: Text("Profile"),
-            ),
-          ],
-        ),
+      body: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text("Home"),
 
+          VerticalDivider(
+            width: 40,
+            thickness: 3,
+            color: Colors.orange,
+            indent: 10,
+            endIndent: 10,
+          ),
+
+          Text("Profile"),
+        ],
+      ),
 
         // body with Center = only for center a child
         // body: Container(
