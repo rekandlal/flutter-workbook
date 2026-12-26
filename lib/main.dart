@@ -62,15 +62,37 @@ class HomePage extends StatelessWidget{
 
 
         // CircleAvatar widget
-        body: Center(
-          child: CircleAvatar(
-            radius: 200,
-            backgroundColor: Colors.pink,
-            backgroundImage: AssetImage(
-              'assets/image/mia-khalifa.png',
+        // body: Center(
+        //   child: CircleAvatar(
+        //     radius: 200,
+        //     backgroundColor: Colors.pink,
+        //     backgroundImage: AssetImage(
+        //       'assets/image/mia-khalifa.png',
+        //     ),
+        //
+        //   )
+        // ),
+
+        body: Column(
+          children: [
+            ListTile(
+              leading: Icon(Icons.home),
+              title: Text("Home"),
             ),
 
-          )
+            Divider(
+              height: 30,
+              thickness: 3,
+              color: Colors.orange,
+              indent: 20,
+              endIndent: 20,
+            ),
+
+            ListTile(
+              leading: Icon(Icons.person),
+              title: Text("Profile"),
+            ),
+          ],
         ),
 
 
